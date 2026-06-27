@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Novia</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header>
+      <nav>
+        <h2 class="logo">My Portfolio</h2>
+
+        <div class="nav-right">
+          <button id="themeBtn">🌙</button>
+
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home" class="home">
+      <div data-aos="zoom-in" data-aos-duration="1000">
+        <img src="img/NFM.jpeg" alt="Foto Profil" />
+      </div>
+
+      <h1>Novia Fatramayudha Mirny</h1>
+
+      <p>Student of Information Systems</p>
+      <p id="typing"></p>
+
+      <button onclick="showMessage()">Selengkapnya</button>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+
+      <p>
+        An Information Systems student with a profound passion for Web
+        Development, Data Analytics, and Business Intelligence. In web creation,
+        I am well-versed in building responsive and interactive applications
+        utilizing HTML/CSS along with programming languages such as Java and
+        Python. Complementing my technical skills, I possess strong capabilities
+        in processing and transforming raw data into smart, actionable business
+        insights leveraging modern data analytics platforms like Orange and
+        KNIME. 
+	<br></br> 
+	Beyond my academic pursuits, I actively balance a dynamic career
+        as a professional worker and an independent entrepreneur. Navigating
+        these professional ventures while thriving as a resilient single mother
+        has masterfully sharpened my time management, adaptability, and
+        leadership qualities. This multifaceted background empowers me with a
+        unique blend of technical expertise, business acumen, and unwavering
+        determination, making me ready to drive impactful results in any
+        forward-thinking organization.
+      </p>
+    </section>
+
+    <!-- Project -->
+    <section id="project">
+      <h2>My Projects</h2>
+
+      <div class="container-project">
+        <div class="card">
+          <div data-aos="flip-left" data-aos-duration="1000">
+            <img src="img/nfm.png" alt="Foto project1" />
+            <h3>NFM Selling</h3>
+            <p>
+              NFM Selling (Networking Fast Moving Selling) is a home-based
+              business established in 2021. It was founded and managed by a
+              single mother who also works in the private sector. Initially, the
+              business arose out of personal need and a passion for online
+              buying and selling.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <div data-aos="flip-left" data-aos-duration="1000">
+            <img src="img/Form.png" alt="Foto project2" />
+            <h3>Purchase Bonus Calculation Form</h3>
+            <p>
+              This web-based application is designed as a simple point-of-sale
+              system for recording transactions and automatically calculating
+              in-store purchase bonuses. The focus is on a user-friendly
+              experience and automating the store's operational business logic.
+            </p>
+            <a
+              href="https://fatramayudha.github.io/bonus-pembelian/"
+              target="_blank"
+            >
+              <strong>Purchase Bonus Calculation Form</strong></a
+            >
+          </div>
+        </div>
+        <div class="card">
+          <div data-aos="flip-left" data-aos-duration="1000">
+            <img src="img/blogpage.png" alt="Foto project3" />
+            <h3>A Daily Bloger of Fatramayudha</h3>
+            <p>
+              This blog is a space where I share my daily experiences and
+              insights. Fatramayudha di Blog is a personal digital journal dedicated as a space to share daily experiences, life reflections, and deep 		insights about the professional world from a mother's perspective. One of the main focuses of the writings highlights the dynamics and valuable 	challenges of being a career woman and a parent through the "Working Mom" article series. Through a warm and inspiring narrative, this blog aims to 	provide motivation, real stories, and a platform to exchange thoughts with its online readers.
+            </p>
+            <a href="https://fatramayudha.blogspot.com/" target="_blank">
+              <strong>Fatramayudha Blog</strong></a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <form>
+        <input type="text" placeholder="Nama" />
+
+        <input type="email" placeholder="Email" />
+
+        <textarea placeholder="Pesan"></textarea>
+
+        <button type="button" onclick="sendWhatsApp()">
+          Kirim via WhatsApp
+        </button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <button id="topBtn">↑</button>
+    <div id="loader">Loading...</div>
+    <footer>
+      <p>© 2026 NFM</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        once: false,
+        mirror: true,
+        duration: 800,
+      });
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>
